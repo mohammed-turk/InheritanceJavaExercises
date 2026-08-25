@@ -16,16 +16,16 @@ public class Square extends Rectangle{
 
     public void setSide(double side){
         super.setLength(side);
+        super.setWidth(side);
     }
 
-    @Override
+
     public double getArea(){
-        return getSide() * getSide();
+        return super.getArea();
     }
 
-    @Override
     public double getPerimeter(){
-        return getSide() * 4;
+        return super.getPerimeter();
     }
 
 

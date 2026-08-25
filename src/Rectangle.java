@@ -40,7 +40,7 @@ public class Rectangle extends Shape{
     }
 
     public double getPerimeter(){
-        return 2 * (getWidth() * getLength());
+        return 2 * (getWidth() + getLength());
     }
 
     @Override

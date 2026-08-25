@@ -2,7 +2,10 @@ public class Shape {
     private String color;
     private boolean filled;
 
-    public Shape(){}
+    public Shape(){
+        color = "green";
+        filled = true;
+    }
 
     public Shape(String color, boolean filled){
         this.color = color;
